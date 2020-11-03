@@ -2,6 +2,8 @@
 
 该仓库包含了 Luban 在运行期间所依赖的插件、库的代码以及开发、构建和发版的脚本代码。
 
+Luban 使用了 [lerna](https://lerna.js.org/) 来管理代码和发布包到 [npm](https://www.npmjs.com/)。使用了 [vercel](https://vercel.com/) 一键发布/预发布文档。
+
 ## 目录结构
 
 仓库代码目录结构如下：
