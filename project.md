@@ -60,5 +60,5 @@
 
 *cli-shared-types* 只是导出一些全局定义的接口和类型，另外 *cli* 和 *cli-plugin-service* 编译出来的类型声明文件也会拷贝到该包的 *dist* 目录下。
 
-*cli-shared-utils* 提供了一些工具函数，比如日志答应、模块加载、规则检验等。
+*cli-shared-utils* 提供了一些工具函数，比如日志打印、模块加载、规则检验等。
 
