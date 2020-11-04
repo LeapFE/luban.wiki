@@ -23,7 +23,7 @@
 
 黑色块为现有的创建项目的流程，白色块为新增的创建 Lib 的流程。
 
-新增一个package: @luban-cli/cli-lib-service，将提供一下服务：
+新增一个package: @luban-cli/cli-lib-service，将提供以下服务：
 
 1. 提供命令 `cli-lib-service publish`，发布版本
 
