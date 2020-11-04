@@ -18,14 +18,14 @@
 
 + CLI 插件
 
-  整个系统采用插件式架构开发。一个插件是一个可以向项目中提供可选特性的包，例如 TypeScript、ESLint 以及单元测试等。当使用 `luban init` 命令创建项目时，插件会根据配置写入模板文件、增加配置文件以及扩展 *package.json* 等。在本地开发和构建时，插件同时会去修改 ==webpack== 配置和其他工具的配置。
+  整个系统采用插件式架构开发。一个插件是一个可以向项目中提供可选特性的包，例如 TypeScript、ESLint 以及单元测试等。当使用 `luban init` 命令创建项目时，插件会根据配置写入模板文件、增加配置文件以及扩展 *package.json* 等。在本地开发和构建时，插件同时会去修改 webpack 配置和其他工具的配置。
 
 所以，系统最终在终端中提供了两个命令：`luban` 和 `luban-cli-service`。这两个命令分别在创建项目和运行项时使用，在使用 `luban init` 创建项目阶段称之为 **创建时**，使用 `luban-cli-service serve/build` 命令运行/构建项目阶段称之为 **运行时**：
 
 ![Xnip2020-11-04_10-18-08](https://tva1.sinaimg.cn/large/0081Kckwly1gkcxeypsm4j311i0u0n0l.jpg)
 
 
-无论使用那个命令，都会去调用插件。一个插件必须提供一个 *generator.js* 文件供 ==@luban-cli/cli== 调用，*index.js* 文件则是可选的，供 ==@luban/cli-plugin-service== 调用。
+无论使用那个命令，都会去调用插件。一个插件必须提供一个 *generator.js* 文件供 @luban-cli/cli 调用，*index.js* 文件则是可选的，供 @luban/cli-plugin-service 调用。
 
 ### `luban init <project>`
 
