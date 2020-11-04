@@ -40,5 +40,9 @@
 4. 提供一份用于启动本地服务和构建 [UMD(Universal Module Definition)](https://github.com/umdjs/umd) 模块系统的 webpack 配置
 
    > 根据 preset 生成一份合理的 webpack 配置文件到项目里
+   
+5. 提供命令 `cli-lib-service test`，运行单元测试；`cli-lib-service coverage` 收集测试覆盖率
+
+   > [jest](https://jestjs.io/) + [enzyme](https://enzymejs.github.io/enzyme/) 来测试组件和 react hooks 以及收集测试覆盖率
 
 所以 @luban-cli/cli-lib-service 时默认安装在项目内的(默认项目的开发依赖)。
