@@ -22,7 +22,7 @@
 
 所以，系统最终在终端中提供了两个命令：`luban` 和 `luban-cli-service`。这两个命令分别在创建项目和运行项时使用，在使用 `luban init` 创建项目阶段称之为 **创建时**，使用 `luban-cli-service serve/build` 命令运行/构建项目阶段称之为 **运行时**：
 
-![Xnip2020-11-04_10-18-08](https://tva1.sinaimg.cn/large/0081Kckwly1gkcxeypsm4j311i0u0n0l.jpg)
+![image-20201104222009147](https://i.loli.net/2020/11/04/rK3nPdmSCbc6DhN.png)
 
 
 无论使用那个命令，都会去调用插件。一个插件必须提供一个 *generator.js* 文件供 @luban-cli/cli 调用，*index.js* 文件则是可选的，供 @luban/cli-plugin-service 调用。
@@ -46,3 +46,4 @@
 ![Xnip2020-11-04_11-23-59](https://tva1.sinaimg.cn/large/0081Kckwly1gkcz7zjslrj30ig0kw75n.jpg)
 
 其中绿色块提到的内置插件会被优先调用，这个插件位于 *packages/@luban/cli-plugin-service/src/commands* 和 *packages/@luban/cli-plugin-service/src/config* 目录下，这些内置插件会根据环境的不同提供一份 webpack 配置，同时也会在 `luban-cli-service` 上注册一些可以在项目内调用的命令。
+
