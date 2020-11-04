@@ -99,7 +99,7 @@ export default function(api: PluginAPI, options: ProjectConfig): void {
 }
 ```
 
-第一个参数是一个 `PluginAPI` 实例，将会给插件提供注册命令、解析和修改 webpack 配置、设置模式等能力；第二个参数为项目配置信息，及 *luban.config.ts/js* 导出的内容。
+第一个参数是一个 `PluginAPI` 实例，将会给插件提供注册命令、解析和修改 webpack 配置、设置模式等能力；第二个参数为项目配置信息，即 *luban.config.ts/js* 导出的内容。
 
 具体的函数签名见 *packages/@luban/cli-plugin-service/src/definitions.ts* 中的 `PluginApplyCallback` 接口定义。
 
