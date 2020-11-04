@@ -34,7 +34,23 @@ node index.js init project_name -l
 
 > 注意上面的项目名一定要是 *project_name*，因为这个目录是被 git 忽略的。如果要使用别的项目名称，记得在 *.gitignore* 中忽略该项目名称。
 
+## 本地调试和验证
 
+进入  *@luban-cli/cli* 的 *bin* 目录后，执行：
+
+```shell
+node --inspect-brk index.js init project_name -l
+```
+
+然后在 chrome 浏览器地址栏输入：**chrome://inspect**，可以看到：
+
+![image-20201104114002052](https://tva1.sinaimg.cn/large/0081Kckwly1gkcznzbj5qj31he0u00y3.jpg)
+
+点击 **inspect**，可以看到断点暂停在了 *bin/index.js* 文件的第一行：
+
+![image-20201104114036080](https://tva1.sinaimg.cn/large/0081Kckwly1gkczokfcu8j31gl0u0tqx.jpg)
+
+可以在代码指定的关键阶段添加 `debugger` 关键字，告诉 Chrome DevTools 在何处暂停程序执行。更多关于调试的技巧可以阅读  [Node.js 调试指南](https://github.com/nswbmw/node-in-debugging)。
 
 ## 工程所有可用脚本
 
