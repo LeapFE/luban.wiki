@@ -4,7 +4,6 @@
 * [2.0开发计划](https://github.com/LeapFE/luban/wiki/roadmap)
 * 贡献代码
   * [如何开发](https://github.com/LeapFE/luban/wiki/development)
-  * [如何本地调试和验证](https://github.com/LeapFE/luban/wiki/debug-and-test)
   * [如何提交代码](https://github.com/LeapFE/luban/wiki/commit)
   * [如何预发布版本](https://github.com/LeapFE/luban/wiki/prepublish)
   * [如何撰写文档](https://github.com/LeapFE/luban/wiki/write-doc)
