@@ -4,6 +4,7 @@
 * [2.0开发计划](https://github.com/LeapFE/luban/wiki/roadmap)
   * [支持 react-component-library(lib) 设计文档](https://github.com/LeapFE/luban/wiki/react-component-library-design-doc)
   * [支持 SSR 设计文档](https://github.com/LeapFE/luban/wiki/ssr)
+  * [支持 MPA 设计文档](https://github.com/LeapFE/luban/wiki/mpa)
 * 贡献代码
   * [如何开发](https://github.com/LeapFE/luban/wiki/development)
   * [如何提交代码](https://github.com/LeapFE/luban/wiki/commit)
