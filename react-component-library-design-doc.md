@@ -10,7 +10,7 @@
 4. 提供可选的 StyleLint Config
 5. 提供可选的 Commitizen + Commitlint + Changelog
 6. 支持构建 ESModule、CommonJS 和 UMD 模块系统
-7. 图片。字体等媒体资源处理方案
+7. 图片、字体等媒体资源处理方案
 8. 提供一个内置的本地开发服务，方便预览和验证
 9. 单元测试和测试覆盖率方案
 10. 发布和预发布方案
