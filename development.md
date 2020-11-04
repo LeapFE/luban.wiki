@@ -52,6 +52,73 @@ node --inspect-brk index.js init project_name -l
 
 可以在代码指定的关键阶段添加 `debugger` 关键字，告诉 Chrome DevTools 在何处暂停程序执行。更多关于调试的技巧可以阅读  [Node.js 调试指南](https://github.com/nswbmw/node-in-debugging)。
 
+### 添加一个插件
+
+在根目录下执行：
+
+```shell
+node node_modules/lerna/cli.js create @luban/<package>
+```
+
+将会在 *package/@luban* 目录下创建一个 package，需要删除 *lib* 和 *__tests__* 目录，将插件包的目录结果调整为下面这个结构：
+
+```shell
+├── .npmignore         # 指定哪些文件或目录在发布时被忽略
+├── CHANGELOG.md       # 更新记录
+├── LICENSE            # 许可证
+├── README.md          # 包说明
+├── dist               # 包构建时产出目录
+├── package.json
+├── src                # 包源代码目录
+│   ├── generator.ts   # (必选)该文件会被 @luban-cli/cli 在创建项目时调用
+│   ├── index.ts       # (可选)该文件会被 @luban-cli/cli-plugin-service 在运行项目时调用
+│   └── template       # (可选)创建项目时写入的模板文件
+├── tsconfig.json      # typescript 配置，继承自仓库根目录下的 tsconfig.json
+├── types.d.ts         # 声明一些没有类型声明的模块
+```
+
+其中，*src/generator.js* 是必须的，这个文件会被 @luban-cli/cli 在创建时调用；*src/index.js* 是可选的，如果被 @luban-cli/cli-plugin-service 发现，会调用它。
+
+*src/generator.js* 文件应该默认导出一个接收两个参数的函数：
+
+```typescript
+export default function(api: GeneratorAPI, rootOptions: Required<RootOptions>): void {
+  // do something
+}
+```
+
+第一个参数是一个 `GeneratorAPI` 实例，将会给插件提供扩展 *package.json*、渲染模板、执行命令等能力；第二个参数包含了完整的 preset 信息，比如选择了那种开发语言、项目名称、eslint 配置等。
+
+具体的函数签名见 *packages/@luban/cli/src/definitions.ts* 中的 `ApplyFn` 接口定义。
+
+*src/index.js* 文件应该默认导出一个接收两个参数的函数：
+
+```typescript
+export default function(api: PluginAPI, options: ProjectConfig): void {
+  // do something
+}
+```
+
+第一个参数是一个 `PluginAPI` 实例，将会给插件提供注册命令、解析和修改 webpack 配置、设置模式等能力；第二个参数为项目配置信息，及 *luban.config.ts/js* 导出的内容。
+
+具体的函数签名见 *packages/@luban/cli-plugin-service/src/definitions.ts* 中的 `PluginApplyCallback` 接口定义。
+
+#### 为插件添加依赖
+
+将目录 @luban 下的一个 package 作为另外一个 package 的依赖，注意带上版本号:
+
+```shell
+yarn workspace <package> add <another_package>@version
+```
+
+为目录 @luban 下的某一个 package 添加依赖(默认为生产依赖):
+
+```shell
+yarn workspace <package> add <package_name>@version
+```
+
+使用 `-D` 参数添加开发依赖 `yarn workspace <package> add <package_name>@version -D`
+
 ## 工程所有可用脚本
 
 ```json
