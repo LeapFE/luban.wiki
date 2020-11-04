@@ -4,13 +4,13 @@
 
 + CLI
 
-  即 ==@luban-cli/cli==，是一个全局安装的 npm 包，提供了终端里的 `luban` 命令。可以通过 `luban init` 快速创建一个新项目。
+  即 @luban-cli/cli，是一个全局安装的 npm 包，提供了终端里的 `luban` 命令。可以通过 `luban init` 快速创建一个新项目。
 
 + CLI 服务
 
-  CLI 服务 ==(@luban/cli-plugin-service)== 是一个开发环境依赖。它是一个 npm 包，局部安装在每个
+  CLI 服务 (@luban/cli-plugin-service) 是一个开发环境依赖。它是一个 npm 包，局部安装在每个
 
-  ==@luban-cli/cli== 创建的项目中。CLI 服务是对 [webpack](http://webpack.js.org/) 和 [webpack-dev-server](https://github.com/webpack/webpack-dev-server) 的上层封装。提供了：
+  @luban-cli/cli 创建的项目中。CLI 服务是对 [webpack](http://webpack.js.org/) 和 [webpack-dev-server](https://github.com/webpack/webpack-dev-server) 的上层封装。提供了：
 
   + 加载其它 CLI 插件的核心服务
   + 一份合理的针对不同环境的 webpack 配置
