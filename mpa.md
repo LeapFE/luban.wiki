@@ -35,9 +35,9 @@ const mpa: SSR = {
 
    > 默认 *src/views* 下面的所有目录中的 *index.tsx*作为入口文件；
    >
-   > `path` 为 `src/views/**/index.tsx`
+   > `path` 为 `src/views/{dir}/index.tsx`
    >
-   > `filename` 以目录名称命名，即 `${dir}.html`；
+   > `filename` 以目录名称命名，即 `{dir}.html`；
    >
    > `template` 默认为 *template/index.html*；
    >
@@ -49,7 +49,7 @@ const mpa: SSR = {
 
    > 每一项作为一个入口。
    >
-   > `path` 可以指定入口得路径(相对或者绝对路径)；
+   > `path` 可以指定入口的路径(相对或者绝对路径)；
    >
    > `filename` 指定输出的HTML文件名，缺省时以入口名称作为默认值；
    >
