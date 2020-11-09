@@ -10,3 +10,10 @@
 
 ### 实施方案
 
+借助本地启动的 webpack-dev-server 来返回渲染好的 html 文件
+
+1. 需要一份用于服务端渲染的 webpack 配置（serverSideWebpackConfig）
+2. 创建一个 webpack compiler，获取 compile 后的内容并转换为 commonjs 模块（serverSideBundle）
+3. 需要一个模板（serverSideTemplate）
+4. 创建应用 -> 渲染（ReactDOMServer.renderToString）-> 生成 html 内容
+
