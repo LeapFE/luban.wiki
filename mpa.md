@@ -13,7 +13,7 @@
 在 *luban.config.ts* / *luban.config.js* 配置文件中新增一个 `ssr` 的配置项：
 
 ```typescript
-type SSR = boolean | {
+type MPA = boolean | {
   [entry: string]: {
     path: string | string[];
     filename?: string;
@@ -23,7 +23,7 @@ type SSR = boolean | {
 };
 
 // 例如
-const ssr: SSR = {
+const mpa: MPA = {
   "app": {
     path: "src/app.tsx",
     filename: "app.html",
