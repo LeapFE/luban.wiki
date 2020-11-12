@@ -29,3 +29,5 @@
 3. 需要一个模板（serverSideTemplate）
 
 4. 创建应用 -> 渲染（ReactDOMServer.renderToString）-> 生成 html 内容
+
+[](https://cloud.githubusercontent.com/assets/499550/17607895/786a415a-5fee-11e6-9c11-45a2cfdf085c.png)
