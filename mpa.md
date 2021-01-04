@@ -10,7 +10,7 @@
 
 ### 实施方案
 
-在 *luban.config.ts* / *luban.config.js* 配置文件中新增一个 `ssr` 的配置项：
+在 *luban.config.ts* / *luban.config.js* 配置文件中新增一个 `mpa` 的配置项：
 
 ```typescript
 type MPA = boolean | {
